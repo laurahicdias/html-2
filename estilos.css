@@ -1,0 +1,45 @@
+*{
+
+    margin:0%;
+    padding:0%;
+    box-sizing:border-box;
+
+}
+    
+.conteiner{
+display: flex;
+height:1000px;
+width:1000px;
+background-color: rgb(245, 232, 215);
+border-style: dotted;
+}
+
+.box1{
+height:300px;
+width:300px;
+background-color: rgb(148, 228, 201);
+border-style: dotted;
+margin:6px;
+padding:5px;
+border-radius: 5px;
+}
+
+.box2{
+height:300px;
+width:300px;
+background-color: rgb(195, 158, 230);
+border-style: dotted;
+margin:6px;
+padding:5px;
+border-radius: 5px;
+}
+
+.box3{
+height:300px;
+width:300px;
+background-color: rgb(221, 143, 198);
+border-style: dotted;
+margin:6px;
+padding:5px;
+border-radius: 5px;
+}
